@@ -1,0 +1,95 @@
+/* =========================
+   GALLERY PAGE STYLES
+========================= */
+
+/* HERO (override slightly for gallery if needed) */
+.hero {
+    height: auto;
+    width: 100%;
+    justify-content: center;
+    background: var(--background-color);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* FILTER BUTTONS */
+.btn {
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--button-hover);
+    transform: translateY(-2px);
+}
+
+/* FILTER SECTION */
+.filter-section {
+    text-align: center;
+    padding: 20px;
+}
+
+/* GALLERY GRID OVERRIDE (important for better layout than skills-grid) */
+#galleryGrid {
+    max-width: var(--container-width);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax( auto, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+}
+
+/* GALLERY CARD */
+.skill-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 20px var(--shadow-color);
+    transition: var(--transition);
+
+    text-align: center;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGE INSIDE CARD */
+.skill-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+.skill-card h3 {
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+/* ACTIVE NAV LINK */
+.nav-item a.active {
+    color: var(--secondary-color);
+}
+
+.nav-item a.active::after {
+    width: 100%;
+}
+
+/* FOOTER ICON FIX (AOS friendly) */
+.footer-socials a i {
+    font-size: 16px;
+}
